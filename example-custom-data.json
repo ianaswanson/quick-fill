@@ -1,0 +1,156 @@
+{
+  "version": "1.0",
+  "description": "Example custom data file for Quick Fill extension",
+  "documentation": {
+    "usage": "Place this file at https://yourdomain.com/.well-known/quick-fill-data.json",
+    "purpose": "Provides domain-specific test data for form filling during demos and testing",
+    "priority": "Custom field mappings > Persona fields > Default realistic data"
+  },
+  "config": {
+    "skipCheckboxes": false,
+    "defaultYear": null,
+    "_comment": "Optional configuration: skipCheckboxes (boolean) - don't auto-check checkboxes, defaultYear (string) - override year fields"
+  },
+  "personas": [
+    {
+      "firstName": "Sarah",
+      "lastName": "Chen",
+      "name": "Sarah Chen",
+      "email": "sarah.chen@acmecorp.com",
+      "phone": "(415) 555-0123",
+      "address": "123 Innovation Drive",
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "94102",
+      "country": "United States",
+      "company": "Acme Industries",
+      "website": "https://www.acmeindustries.com",
+      "username": "schen",
+      "password": "SecurePass123!",
+      "custom": {
+        "customerId": "CUST-2024-001",
+        "productSKU": "PRD-WIDGET-42",
+        "department": "Engineering",
+        "employeeId": "EMP-1001",
+        "accountNumber": "ACC-789456123"
+      }
+    },
+    {
+      "firstName": "Michael",
+      "lastName": "Rodriguez",
+      "name": "Michael Rodriguez",
+      "email": "michael.rodriguez@acmecorp.com",
+      "phone": "(650) 555-0198",
+      "address": "456 Technology Parkway",
+      "city": "Palo Alto",
+      "state": "CA",
+      "zip": "94301",
+      "country": "United States",
+      "company": "Acme Industries",
+      "website": "https://www.acmeindustries.com",
+      "username": "mrodriguez",
+      "password": "AnotherPass456!",
+      "custom": {
+        "customerId": "CUST-2024-002",
+        "productSKU": "PRD-GADGET-17",
+        "department": "Sales",
+        "employeeId": "EMP-1002",
+        "accountNumber": "ACC-123789456"
+      }
+    },
+    {
+      "firstName": "Emily",
+      "lastName": "Johnson",
+      "name": "Emily Johnson",
+      "email": "emily.johnson@acmecorp.com",
+      "phone": "(408) 555-0142",
+      "address": "789 Enterprise Boulevard",
+      "city": "San Jose",
+      "state": "CA",
+      "zip": "95110",
+      "country": "United States",
+      "company": "Acme Industries",
+      "website": "https://www.acmeindustries.com",
+      "username": "ejohnson",
+      "password": "TestDemo789!",
+      "custom": {
+        "customerId": "CUST-2024-003",
+        "productSKU": "PRD-SERVICE-99",
+        "department": "Customer Success",
+        "employeeId": "EMP-1003",
+        "accountNumber": "ACC-456123789"
+      }
+    }
+  ],
+  "fieldMappings": {
+    "customer_id": [
+      "CUST-2024-001",
+      "CUST-2024-002",
+      "CUST-2024-003",
+      "CUST-2024-004",
+      "CUST-2024-005"
+    ],
+    "product_sku": [
+      "PRD-WIDGET-42",
+      "PRD-GADGET-17",
+      "PRD-SERVICE-99",
+      "PRD-TOOL-88",
+      "PRD-DEVICE-33"
+    ],
+    "order_id": [
+      "ORD-2024-10001",
+      "ORD-2024-10002",
+      "ORD-2024-10003",
+      "ORD-2024-10004"
+    ],
+    "invoice_number": [
+      "INV-2024-5001",
+      "INV-2024-5002",
+      "INV-2024-5003",
+      "INV-2024-5004"
+    ],
+    "department": [
+      "Engineering",
+      "Sales",
+      "Marketing",
+      "Customer Success",
+      "Operations",
+      "Finance",
+      "Human Resources"
+    ],
+    "employee_id": [
+      "EMP-1001",
+      "EMP-1002",
+      "EMP-1003",
+      "EMP-1004",
+      "EMP-1005"
+    ],
+    "account_number": [
+      "ACC-789456123",
+      "ACC-123789456",
+      "ACC-456123789",
+      "ACC-789123456",
+      "ACC-456789123"
+    ],
+    "ticket_id": [
+      "TKT-2024-001",
+      "TKT-2024-002",
+      "TKT-2024-003",
+      "TKT-2024-004"
+    ],
+    "project_code": [
+      "PROJ-ALPHA-2024",
+      "PROJ-BETA-2024",
+      "PROJ-GAMMA-2024",
+      "PROJ-DELTA-2024"
+    ]
+  },
+  "notes": [
+    "Personas are selected randomly when the extension is used",
+    "Field mappings match against field name, id, or type (case-insensitive partial matching)",
+    "Custom fields in personas can be accessed by partial name matching",
+    "All standard persona fields: firstName, lastName, name, email, phone, address, city, state, zip, country, company, website, username, password",
+    "You can add any custom fields to personas under the 'custom' object",
+    "If no custom data matches, the extension falls back to realistic random data"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Quick Fill",
+  "version": "1.0.0",
+  "description": "Automatically fill form fields with test data for quick manual testing",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "Quick Fill - Click to fill all form fields"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
